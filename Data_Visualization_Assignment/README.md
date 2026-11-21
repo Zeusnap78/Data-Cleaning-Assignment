@@ -27,3 +27,54 @@ How to view
 Open Census_Visualization_Assignment.xlsx in Microsoft Excel and visit the Comparison all states and 3 Highest Population worksheets. The Source Data worksheet preserves the original dataset.
 Scope note
 The summary charts contain 51 geographic areas, although the source dataset contains 53. The charts intentionally describe the 51-area subset and do not claim full coverage of the source dataset.
+Excel and Python Data Visualizations
+
+Project Overview
+
+This assignment uses Microsoft Excel and Python in JupyterLab to create three data visualizations from the previously selected and cleaned datasets. The purpose is to demonstrate how different visualization techniques can help present information clearly, identify patterns, and make comparisons.
+
+Visualization 1: Top 20 U.S. States by Population (2019)
+
+Technique: Horizontal Bar Chart
+
+This visualization compares the population of the 20 most populated U.S. states in 2019. The states are arranged from highest to lowest population, making it easier to compare their sizes.
+
+Effectiveness: A horizontal bar chart works well because the state names are easy to read, and the differences in population are clearly visible. California has the largest population, followed by Texas and Florida.
+
+Visualization 2: Monthly Google Search Activity (2025–2026)
+
+Technique: Line Chart
+
+This visualization displays monthly Google search activity from June 2025 through November 2026.
+
+Effectiveness: The line chart helps identify changes and fluctuations in search activity over time. It makes increases, decreases, and periods of relatively stable activity easier to recognize. July 2025 has a missing search count, which is preserved rather than replaced with an invented value.
+
+Visualization 3: Male vs. Female Population by State (2019)
+
+Technique: Clustered Bar Chart
+
+This visualization compares male and female populations across 10 U.S. states in 2019.
+
+Effectiveness: The grouped bars allow readers to compare the male and female populations within each state. Different colors help distinguish the two groups, while the horizontal layout keeps the state names readable.
+
+Tools Used
+
+Microsoft Excel for creating and formatting charts.
+
+Python with pandas and matplotlib in JupyterLab for preparing data and generating charts.
+
+Project Files
+
+Excel_Visualizations.xlsx — Three Excel visualizations.
+
+Python_Visualizations.ipynb — Python code and charts.
+
+Python_Top20_Population.png — Population ranking.
+
+Python_Google_Search_Trends.png — Monthly search activity.
+
+Python_Population_by_Sex.png — Male and female population comparison.
+
+Conclusion
+
+Creating the same visualizations in Excel and Python demonstrates how both tools can communicate data effectively. Bar charts are useful for comparing categories, while line charts are better for showing changes over time. Choosing the appropriate chart type helps make data easier to understand and interpret.
